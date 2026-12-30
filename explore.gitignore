@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Python virtual environment
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.dbnode_modules/
+.venv/
+.env
+*.log
